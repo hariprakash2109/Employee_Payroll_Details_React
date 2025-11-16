@@ -1,0 +1,33 @@
+.employee-list ul {
+    list-style: none;
+    padding: 0;
+  }
+  .record, .edit-mode {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 12px;
+    border-bottom: 1px solid #eee;
+  }
+  .record span {
+    flex: 1;
+  }
+  .record button, .edit-mode button {
+    padding: 6px 12px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+  }
+  .record .edit {
+    background-color: #2196F3;
+    color: white;
+  }
+  .record .delete {
+    background-color: #f44336;
+    color: white;
+  }
+  .edit-mode input {
+    padding: 6px;
+    border-radius: 4px;
+    border: 1px solid #ccc;
+  }
